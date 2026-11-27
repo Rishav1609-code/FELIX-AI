@@ -1,0 +1,8 @@
+{
+  "name": "FELIX",
+  "description": "Your personal AI system powered by Gemini 3.5 Flash-Lite and stateful LangGraph workflows. Designed for instant reasoning, clean code, and distraction-free execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
